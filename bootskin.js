@@ -80,6 +80,7 @@
         { id: 'whistler', name: 'Windows Whistler', author: 'Microsoft', description: 'A pre-release boot screen from codename Whistler.', type: 'gif', path: 'skins/whistler.gif', style: 'contain', bgColor: '#000000', delay: 4000 },
         { id: 'x64', name: 'Windows XP x64 Edition', author: 'Microsoft', description: 'Boot screen from the 64-bit edition.', type: 'gif', path: 'skins/x64.gif', style: 'contain', bgColor: '#000000', delay: 4000 },
         { id: 'horror', name: 'Windows XP Horror Edition', author: 'WobbyChip', description: 'The boot screen of the horror.', type: 'gif', path: 'skins/horror.gif', style: 'stretch', bgColor: '#230000', delay: 2743 }
+        { id: 'xp-zianni', name: 'XP Zianni', author: 'Amir Zianni', description: 'It always use a loading circle of the XP Zianni.', type: 'gif', path: 'skins/xp-zianni.gif', style: 'stretch', bgColor '#30ab00', delay: '3000', }
     ];
 
     let selfWindowRef = null;
